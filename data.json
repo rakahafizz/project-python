@@ -1,0 +1,27 @@
+[
+    {
+        "nama": "Robot Gundam",
+        "stok": 5,
+        "harga": 150000
+    },
+    {
+        "nama": "Boneka Beruang",
+        "stok": 10,
+        "harga": 50000
+    },
+    {
+        "nama": "Mobil Remote",
+        "stok": 3,
+        "harga": 250000
+    },
+    {
+        "nama": "Boneka Beruang",
+        "stok": 12,
+        "harga": 19000
+    },
+    {
+        "nama": "mainan",
+        "stok": 19,
+        "harga": 190000
+    }
+]
